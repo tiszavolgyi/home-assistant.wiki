@@ -105,6 +105,7 @@ in a second terminal
 you should see the Hello from MQTT appear in the first terminal window.
 
 
-Credit to:
-* [Digital Ocean](https://www.digitalocean.com/community/questions/systemd-config-to-autostart-mosquitto-broker-on-ubuntu-16-04)
+### Credit to:
+
+* [DigitalOcean](https://www.digitalocean.com/community/questions/systemd-config-to-autostart-mosquitto-broker-on-ubuntu-16-04)
 * [Linoxide.com - Mihajlo Milenovic](https://linoxide.com/tools/setup-mosquitto-mqtt-server-ubuntu-16-04/)
