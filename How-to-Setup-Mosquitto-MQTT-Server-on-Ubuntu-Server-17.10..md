@@ -42,7 +42,8 @@ We next need to make configuration file for Mosquitto MQTT Server, so let's use 
 
 There you can paste this
 
-```persistence true
+```
+persistence true
 persistence_location /var/lib/mosquitto/
 persistence_file mosquitto.db
 log_dest syslog
@@ -55,7 +56,8 @@ log_type information
 connection_messages true
 log_timestamp true
 allow_anonymous false
-password_file /etc/mosquitto/pwfile```
+password_file /etc/mosquitto/pwfile
+```
 
 Config seems long but we added more verbose logs and password file.
 
@@ -69,13 +71,15 @@ Let's add systemd unit file
 
 Paste this there:
 
-```[Unit]
+```
+[Unit]
 Description=Insite MQTT Broker
 [Service]
 ExecStart=/usr/local/sbin/mosquitto -c /etc/mosquitto/mosquitto.conf
 Restart=always
 [Install]
-WantedBy=multi-user.target```
+WantedBy=multi-user.target
+```
 
 Lets start the service
 
