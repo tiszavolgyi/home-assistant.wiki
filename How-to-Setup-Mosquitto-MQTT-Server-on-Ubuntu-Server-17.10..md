@@ -1,6 +1,6 @@
 Mosquitto MQTT Server is a message broker which works over MQTT protocol. MQTT is lightweight messaging protocol that is ISO standard for use on top of TCP/IP protocol.  It is mostly used for communicating with Internet of Things devices. We are going to install Mosquitto on a Ubuntu 16.04 server and we are going to send messages from MQTT-spy software. Mosquitto is an Eclipse project and it is distributed under EDL license. So lets start.
 
-##Create User and install Mosquitto MQTT server
+## Create User and install Mosquitto MQTT server
 
 To get mosquitto installed we need to do following steps. First, update sources list
 
@@ -24,7 +24,7 @@ Next we will install Mosquitto
 `sudo apt-get install mosquitto`
 `sudo apt-get install mosquitto-cilent`
 
-##Configuring Mosquitto MQTT Server
+## Configuring Mosquitto MQTT Server
 
 After install is done, we need to make password for new user.
 
@@ -93,7 +93,7 @@ To make it start on boot do this command
 
 `sudo systemctl enable mosquitto.service`
 
-##Test
+## Test
 We can open terminal window on server and type following command
 
 `mosquitto_sub -t /# -u youruser -P yurpasswod`
