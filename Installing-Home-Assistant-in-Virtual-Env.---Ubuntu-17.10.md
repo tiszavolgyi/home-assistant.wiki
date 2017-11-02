@@ -4,10 +4,10 @@ Virtualenvs are pretty easy to setup. This example will walk through one method 
 
 STEP 0: INSTALL SOME DEPENDENCIES
 
-$ sudo apt-get update
-$ sudo apt-get upgrade
-$ sudo apt-get install python3-pip python3-dev
-$ sudo pip3 install --upgrade virtualenv
+`$ sudo apt-get update`
+`$ sudo apt-get upgrade`
+`$ sudo apt-get install python3-pip python3-dev`
+`$ sudo pip3 install --upgrade virtualenv`
 
 ## STEP 1: CREATE A HOME ASSISTANT USER & GROUP
 
