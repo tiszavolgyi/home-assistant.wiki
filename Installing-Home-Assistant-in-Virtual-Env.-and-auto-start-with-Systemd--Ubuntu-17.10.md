@@ -77,7 +77,7 @@ The -H flag is important. It sets the $HOME environment variable to /home/homeas
 
 Upgrading Home Assistant is simple, just repeat steps 3, 5 and 6.
 
-## STARTING HOME ASSISTANT ON BOOT using systemd
+## STARTING HOME ASSISTANT ON BOOT USING SYSTEMD
 
 If Home Assistant install is not located at /srv/homeassistant, please modify the ExecStart= line appropriately.
 
