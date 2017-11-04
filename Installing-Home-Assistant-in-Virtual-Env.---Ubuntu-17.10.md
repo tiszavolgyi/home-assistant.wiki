@@ -2,7 +2,7 @@ There are several reasons why it makes sense to run Home Assistant in a virtual 
 
 Virtualenvs are pretty easy to setup. This example will walk through one method of setting one up (there are certainly others). We’ll be using Debian in this example (as many Home Assistant users are running Raspbian on a Raspberry Pi), but all of the Python related steps should be the same on just about any platform.
 
-STEP 0: INSTALL SOME DEPENDENCIES
+## STEP 0: INSTALL SOME DEPENDENCIES
 
 ```
 $ sudo apt-get update
