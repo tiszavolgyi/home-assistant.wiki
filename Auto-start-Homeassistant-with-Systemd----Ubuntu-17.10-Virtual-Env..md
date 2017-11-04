@@ -10,6 +10,13 @@ A service file is needed to control Home Assistant with systemd. The template be
 For most systems, the file is `/etc/systemd/system/home-assistant@[your user].service` with [your user] replaced by the user account that Home Assistant will run as (normally homeassistant). In particular, this is the case for Ubuntu 16.04.
 If unfamiliar with command-line text editors, `sudo nano -w [filename]` can be used with [filename] replaced with the full path to the file. Ex. `sudo nano -w /etc/systemd/system/home-assistant@[your user].service`. After text entered, press CTRL-X then press Y to save and exit.
 
+**However, if you installed in Virtual Env [(see this page)](https://github.com/tiszavolgyi/home-assistant/wiki/Installing-Home-Assistant-in-Virtual-Env.---Ubuntu-17.10), then your location will be `/srv/homeassistant/bin/hass` and you have to activate Virtual Env first.**
+
+```
+source /srv/homeassistant/bin/activate
+whereis hass
+```
+
 
 ## STARTING HOME ASSISTANT ON BOOT USING SYSTEMD
 
