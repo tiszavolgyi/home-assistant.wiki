@@ -77,8 +77,20 @@ The -H flag is important. It sets the $HOME environment variable to /home/homeas
 
 Upgrading Home Assistant is simple, just repeat steps 3, 5 and 6.
 
-## STARTING HOME ASSISTANT ON BOOT
+## STARTING HOME ASSISTANT ON BOOT using systemd
 
-The autostart instructions will work just fine, just be sure to replace /usr/bin/hass with /srv/homeassistant/bin/hass and specify the homeassistant user where appropriate.
+If Home Assistant install is not located at /srv/homeassistant, please modify the ExecStart= line appropriately.
 
- 
+```
+[Unit]
+Description=Home Assistant
+After=network.target
+
+[Service]
+Type=simple
+User=%i
+ExecStart=/srv/homeassistant/bin/hass -c "/home/homeassistant/.homeassistant"
+
+[Install]
+WantedBy=multi-user.target
+```
