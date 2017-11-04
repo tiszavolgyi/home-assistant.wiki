@@ -94,3 +94,6 @@ ExecStart=/srv/homeassistant/bin/hass -c "/home/homeassistant/.homeassistant"
 [Install]
 WantedBy=multi-user.target
 ```
+
+### Credit to:
+[Home Assistant](https://home-assistant.io)
