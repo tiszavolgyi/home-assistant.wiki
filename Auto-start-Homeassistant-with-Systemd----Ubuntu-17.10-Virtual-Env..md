@@ -13,8 +13,8 @@ If unfamiliar with command-line text editors, `sudo nano -w [filename]` can be u
 **However, if you installed HomeAssistant in Virtual Env [(see this page)](https://github.com/tiszavolgyi/home-assistant/wiki/Installing-Home-Assistant-in-Virtual-Env.---Ubuntu-17.10), then your location will be `/srv/homeassistant/bin/hass` and you have to activate Virtual Env first.**
 
 ```
-source /srv/homeassistant/bin/activate
-whereis hass
+$ source /srv/homeassistant/bin/activate
+$ whereis hass
 ```
 
 
