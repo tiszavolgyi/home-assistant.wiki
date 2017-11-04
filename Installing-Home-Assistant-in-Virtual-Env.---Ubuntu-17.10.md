@@ -13,7 +13,7 @@ $ sudo pip3 install --upgrade virtualenv
 
 ## STEP 1: CREATE A HOME ASSISTANT USER & GROUP
 
-This step is optional, but it’s a good idea to give services like Home Assistant their own user. It gives you more granular control over permissions, and reduces the exposure to the rest of your system in the event there is a security related bug in Home Assistant. This is a reasonably Linux oriented step, and will look different on other operating systems (or even other Linux distributions).
+This step is optional, but it’s a good idea to give services like Home Assistant their own user. It gives you more granular control over permissions and reduces the exposure to the rest of your system in the event there is a security-related bug in Home Assistant. This is a reasonably Linux oriented step, and will look different on other operating systems (or even other Linux distributions).
 
 ```
 $ sudo adduser --system homeassistant
