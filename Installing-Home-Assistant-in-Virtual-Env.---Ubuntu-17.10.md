@@ -15,8 +15,10 @@ $ sudo pip3 install --upgrade virtualenv
 
 This step is optional, but it’s a good idea to give services like Home Assistant their own user. It gives you more granular control over permissions, and reduces the exposure to the rest of your system in the event there is a security related bug in Home Assistant. This is a reasonably Linux oriented step, and will look different on other operating systems (or even other Linux distributions).
 
-`$ sudo adduser --system homeassistant`
-`$ sudo addgroup homeassistant`
+```
+$ sudo adduser --system homeassistant
+$ sudo addgroup homeassistant
+```
 
 Home Assistant stores its configuration in $HOME/.homeassistant by default, so in this case, it would be in /home/homeassistant/.homeassistant
 
@@ -28,8 +30,10 @@ If you plan to use a Z-Wave controller, you will need to add this user to the di
 
 This can be anywhere you want. We chose to put it in /srv. You also need to change the ownership of the directory to the user you created above (if you created one).
 
-`$ sudo mkdir /srv/homeassistant`
-`$ sudo chown homeassistant:homeassistant /srv/homeassistant`
+```
+$ sudo mkdir /srv/homeassistant
+$ sudo chown homeassistant:homeassistant /srv/homeassistant
+```
 
 ## STEP 3: BECOME THE NEW USER
 
