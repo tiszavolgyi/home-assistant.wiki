@@ -96,11 +96,11 @@ To make it start on boot do this command
 ## Test
 We can open terminal window on server and type following command
 
-`mosquitto_sub -t /# -u youruser -P yurpasswod`
+`mosquitto_sub -p yourport -t /# -u youruser -P yourpasswod`
 
 in a second terminal
 
-`mosquitto_pub -d -t hello/world -m "Hello from MQTT" -u youruser -P yurpasswod`
+`mosquitto_pub -d -p yourport -t hello/world -m "Hello from MQTT" -u youruser -P yourpasswod`
 
 you should see the Hello from MQTT appear in the first terminal window.
 
