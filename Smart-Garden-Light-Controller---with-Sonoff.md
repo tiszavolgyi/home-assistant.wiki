@@ -1,4 +1,4 @@
-About the project:
+**About the project**
 I could not find any smart garden lighting controller which integrate properly with Home Assistant. The very few smart controllers on the market were very expensive and limited. That was the motivation to build my own. 
 
 **Hardware components**
