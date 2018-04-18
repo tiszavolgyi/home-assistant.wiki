@@ -30,14 +30,17 @@ Many good step-by-step tutorials available on YouTube. Since I was using the Son
 * Once you get a "Succesful" message just restart your device. Please note, if you test the device only one of the switch will work. That's all right, you need to configure the device first.
 * Open the IP address of the device in a web browser and set up your Sonoff type and MQTT connection. This will be straightforward. 
 
-## Step 3. Do all the wiring based on the diagram above and install all the parts into the weatherproof outdoor electrical box. 
+### Step 3. Do all the wiring 
+Do all the wiring based on the diagram above and install all the parts into the weatherproof outdoor electrical box. 
 
-## Step 4. Install the electrical box, the wires into the ground and the garden lights. I am not going to explain these steps since there are many videos on YouTube how to install outdoor lighting properly.
+### Step 4. Install the electrical box, lights
+Install the electrical box, the wires into the ground and the garden lights. I am not going to explain these steps since there are many videos on YouTube how to install outdoor lighting properly.
 
-## Step 5. Setup your Home-Assistant and do your automations
+### Step 5. Setup your Home-Assistant and your automation
 
 Example: 
-```################################
+```
+################################
 ### Sonoff Switches
 ################################
 
@@ -53,5 +56,6 @@ Example:
     state_topic: "cmnd/gardenlight/power2"
     command_topic: "cmnd/gardenlight/power2"
     payload_on: "ON"
-    payload_off: "OFF"```
+    payload_off: "OFF"
+```
  
