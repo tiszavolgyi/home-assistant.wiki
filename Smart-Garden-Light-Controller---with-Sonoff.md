@@ -21,10 +21,12 @@ I could not find any smart garden lighting controller which integrate properly w
 ### Step 2. Prepare Sonoff, installing [Tasmota Software](https://github.com/arendst/Sonoff-Tasmota) 
 Many good step-by-step tutorials available on YouTube. Since I was using the Sonoff 4CH Pro my steps were:
 
-* Download Tasmota software
+* Download [Tasmota Software](https://github.com/arendst/Sonoff-Tasmota) 
 * Using atom editor with the platformio-ide extension
 * Modify the wifi access in the Sonoff/user_config.h file
-* Connect the Sonoff with the FT232RL FTDI Mini USB to TTL Serial Converter
-* 
+* Connect the Sonoff with the FT232RL FTDI Mini USB to TTL Serial Converter ![](https://halckemy.s3.amazonaws.com/uploads/attachments/470816/sonoff_ftdi_wiring_EoqRbBtHoD.png)
+* Turn Sonoff into firmware flash mode: connect the GPIO0 pin to the GND with a jumper and then turn on the module. Three lights should be on, if the blue LED indicates a WiFi activity, it means that the module is not in flash mode. We must start again. ![](https://projetsdiy.fr/wp-content/uploads/2017/09/sonoff-4ch-pro-esp8285-flash-mode.jpg)
+* Open the platformio.ini file (located in your downloaded Tasmota software root folder) in atom editor and click the "PlatformIO/Upload" button
+
 
  
