@@ -27,6 +27,31 @@ Many good step-by-step tutorials available on YouTube. Since I was using the Son
 * Connect the Sonoff with the FT232RL FTDI Mini USB to TTL Serial Converter ![](https://halckemy.s3.amazonaws.com/uploads/attachments/470816/sonoff_ftdi_wiring_EoqRbBtHoD.png)
 * Turn Sonoff into firmware flash mode: connect the GPIO0 pin to the GND with a jumper and then turn on the module. Three lights should be on, if the blue LED indicates a WiFi activity, it means that the module is not in flash mode. We must start again. ![](https://projetsdiy.fr/wp-content/uploads/2017/09/sonoff-4ch-pro-esp8285-flash-mode.jpg)
 * Open the platformio.ini file (located in your downloaded Tasmota software root folder) in atom editor and click the "PlatformIO/Upload" button
+* Once you get a "Succesful" message just restart your device. Please note, if you test the device only one of the switch will work. That's all right, you need to configure the device first.
+* Open the IP address of the device in a web browser and set up your Sonoff type and MQTT connection. This will be straightforward. 
 
+## Step 3. Do all the wiring based on the diagram above and install all the parts into the weatherproof outdoor electrical box. 
 
+## Step 4. Install the electrical box, the wires into the ground and the garden lights. I am not going to explain these steps since there are many videos on YouTube how to install outdoor lighting properly.
+
+## Step 5. Setup your Home-Assistant and do your automations
+
+Example: 
+```################################
+### Sonoff Switches
+################################
+
+  - platform: mqtt
+    name: garden1
+    state_topic: "cmnd/gardenlight/power1"
+    command_topic: "cmnd/gardenlight/power1"
+    payload_on: "ON"
+    payload_off: "OFF"
+
+  - platform: mqtt
+    name: garden2
+    state_topic: "cmnd/gardenlight/power2"
+    command_topic: "cmnd/gardenlight/power2"
+    payload_on: "ON"
+    payload_off: "OFF"```
  
